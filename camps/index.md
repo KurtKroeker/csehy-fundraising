@@ -1,6 +1,6 @@
 ---
 layout: default
-title: About Csehy
+title: Camps
 ---
 
 <nav style="margin:0 0 1rem 0;">
