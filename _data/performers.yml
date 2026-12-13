@@ -1,8 +1,8 @@
-- name: Elsa Krol
-  instrument: Flute, Piano, Voice
-  photo: Elsa-headshot-orig.jpg
-  bio: '11th grade homeschool; flute & piano. Active in Symphonic Band, Marching Band, Symphony Orchestra, Master Singers, and Flute Choir. Selected for PMEA ensembles.'
-  slug: 'elsa-krol'
+- name: Kurt Kroeker
+  instrument: Violin
+  photo: kurt-kroeker-headshot-final.png
+  bio: 'Former violin student of Dr. James Lyon of Penn State University. Kurt performs classical, bluegrass, mariachi, Scottish, and Irish music.'
+  slug: 'kurt-kroeker'
 - name: Charlotte Krol
   instrument: Marimba, Piano
   photo: Charlotte-headshot-orig.jpg
@@ -18,6 +18,11 @@
   photo: josie-headshot-3.png
   bio: '7th grade homeschool; piano & accordion. Sings in Nittany Valley Children’s Choir as part of Blue Choir and Concordia. Self-taught accordionist. Enjoys art and audiobooks.'
   slug: 'josephine-kroeker'
+- name: Jimmy Hallman
+  instrument: ""
+  photo: placeholder-musician.svg
+  bio: 'Jimmy Hallman is a performer at the Csehy Benefit Concert.'
+  slug: 'jimmy-hallman'
 # - name: Example Student
 #   instrument: Violin
 #   photo: placeholder-musician.svg

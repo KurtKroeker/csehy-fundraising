@@ -19,12 +19,6 @@ sections:
         performers:
           - "Josephine Kroeker, piano"
 
-      - title: "Syrinx for Flute Solo, L. 137"
-        composer: "Claude Debussy"
-        dates: "(1862-1918)"
-        performers:
-          - "Elsa Krol, flute"
-        
       - title: "Wedding Day at Troldhaugen, Op. 65, No. 6"
         composer: "Edvard Grieg"
         dates: "(1843-1907)"
@@ -39,27 +33,13 @@ sections:
           - title: "1. Allegro"
         performers: 
           - "Alanna Krol, clarinet"
-          - "Elsa Krol, piano"
 
       - title: "'Lift Thine Eyes to the Mountains' from <i>Elijah</i>"
         composer: "Felix Mendelssohn-Bartholdy"
         dates: "(1809-1847)"
         performers:
           - "Alanna Krol, soprano"
-          - "Elsa Krol, soprano"
           - "Josephine Kroeker, alto"
-
-      - title: "Sonate en Ut for Two Saxophones"
-        composer: "Jean-Marie LeClair"
-        dates: "(1697-1764)"
-        arranger: "Jean-Marie Londeix"
-        movements:
-          - title: "1. Allegro"
-          - title: "2. Sarabanda largo"
-          - title: "3. Allegro"
-        performers: 
-          - "Lance Welch, alto saxophone"
-          - "Mona Chang, alto saxophone"
 
   - title: "Intermission"
     items:
@@ -81,39 +61,17 @@ sections:
         performers:
           - "Charlotte Krol, marimba"
       
-      - title: "Nocturne in E-flat major, Op. 9, No. 2"
-        composer: "Frederic Chopin"
-        dates: "(1810-1849)"
-        performers:
-          - "Elsa Krol, piano"
-        
-      - title: "Suite Irlandaise"
-        composer: "Mathieu Alvado"
-        dates: "(b.1978)"
-        movements:
-          - title: "1. The Kerry Dance"
-          - title: "2. Shenandoah"
-          - title: "3. The Bucks of Oranmore"
-          - title: "4. The Red-Haired Lass"
-        performers:
-          - "Elsa Krol, piccolo"
-          - "Cathy Herrera, flute"
-          - "Susan Kroeker, flute"
-          - "Grace Yang, flute"        
-        
       - title: "L'Abeille (The Bee)"
         composer: "François Schubert"
         dates: "(1808-1878)"
         performers: 
           - "Kurt Kroeker, violin"
-          - "Steve Baird, piano"
       
       - title: "Romance, Op. 41"
         composer: "Anton Rubinstein"
         dates: "(1829-1894)"
         performers: 
           - "Kurt Kroeker, violin"
-          - "Steve Baird, piano"
 
       - title: "Celtic Medley"
         composer: "Traditional"
@@ -125,7 +83,6 @@ sections:
         performers: 
           - "Kurt Kroeker, violin"
           - "Josephine Kroeker, accordion"
-          - "Elsa Krol, tin whistle"
           - "Charlotte Krol, percussion"
           - "Alanna Krol, piano"        
 

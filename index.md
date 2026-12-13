@@ -4,7 +4,7 @@ title: Csehy Benefit Concert
 ---
 
 <section class="hero">
-  <img class="banner-img" src="/assets/images/Krol Benefit Recital_Web Banner.jpg" alt="Csehy Benefit Concert - Support four young musicians raising funds to attend summer music camp." />
+  <img class="banner-img" src="/assets/images/Krol Benefit Recital_Web Banner.jpg" alt="Csehy Benefit Concert - Support young musicians raising funds to attend summer music camp." />
   <!-- <h1>Csehy Benefit Concert</h1>
   <p>Support four young musicians raising funds to attend summer music camp.</p> -->
   <p><strong>Date:</strong> <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Csehy+Benefit+Concert&dates=20260121T000000Z/20260121T020000Z&details=Support+four+young+musicians+raising+funds+to+attend+summer+music+camp.&location=1865+Waddle+Rd,+State+College,+PA+16803&ctz=America/New_York" target="_blank" rel="noopener" id="event-date" style="text-decoration: underline;">Tuesday, January 20, 2026 at 7:00 P.M. (EST)</a> &nbsp;|&nbsp; <strong>Venue:</strong> <a href="https://www.google.com/maps/dir/?api=1&destination=1865+Waddle+Rd,+State+College,+PA+16803" target="_blank" rel="noopener" id="event-venue" style="text-decoration: underline;">Oakwood Presbyterian Church</a></p>
@@ -20,7 +20,7 @@ title: Csehy Benefit Concert
 
 <section class="about">
   <h2>About the Concert</h2>
-  <p>This benefit concert is organized by family and friends to help four talented young musicians attend a summer music camp. Your donation helps cover tuition, travel, and instrument needs.</p>
+  <p>This benefit concert is organized by family and friends to help talented young musicians attend a summer music camp. Your donation helps cover tuition, travel, and instrument needs.</p>
 </section>
 
 <section id="performers-preview">
@@ -57,7 +57,7 @@ title: Csehy Benefit Concert
         <p><a href="https://paypal.me/kurtkroeker" target="_blank" rel="noopener"><img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://paypal.me/kurtkroeker" alt="PayPal QR for kurtkroeker"></a></p>
       </div>
     </div>
-    <h4>For Elsa, Charlotte, and Alanna</h4>
+    <h4>For Charlotte and Alanna</h4>
     <div class="payment-card">
       <div class="qr-container">
         <p><a href="https://venmo.com/Erin-Krol-1" target="_blank" rel="noopener">Venmo</a></p>
