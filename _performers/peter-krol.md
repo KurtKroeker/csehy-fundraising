@@ -5,6 +5,6 @@ name: "Peter Krol"
 instrument: ""
 photo: "placeholder-musician.svg"
 bio: >
-  Peter Krol is a performer at the Csehy Benefit Concert.
+  Peter Krol is a performer at the Music Camps Benefit Concert.
 media_url: ""
 ---

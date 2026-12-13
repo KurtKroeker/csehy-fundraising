@@ -11,7 +11,7 @@ title: Acknowledgements
 
 <h2 style="font-style: italic; font-family: serif;">Thank You! 🙏</h2>
 
-Many thanks to Kurt Kroeker for donating his talents to help us raise funds for summer music school.
+Many thanks to Kurt Kroeker for donating his talents to help us raise funds for summer music camps.
 
 We couldn't do this without your help!
 

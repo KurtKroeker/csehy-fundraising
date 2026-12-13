@@ -25,3 +25,21 @@ All students participate in the Concert Choir and at least one more major ensemb
 Elsa first attended one week of Csehy’s high school program in 2023, and her flute teacher noted how remarkable her progress was in just that short time. This year, she hopes to attend all three weeks of high school camp, along with a selective fourth week that emphasizes chamber music performance. Charlotte plans to attend two weeks of the high school program. Alanna and Cora plan to attend for one week each. The total cost for these eight weeks is about $2,995.
 
 Josephine plans to attend Csehy for the first time, participating in the one-week middle school program. The cost is $950.
+
+# MasterWorks Festival
+
+<div id="masterworks-img">
+  <a href="https://masterworksfestival.org/" target="_blank" rel="noopener">
+    <img src="{{ '/assets/images/masterworks-logo.png' | relative_url }}" alt="MasterWorks Festival logo">
+  </a>
+</div>
+
+The MasterWorks Festival is an intensive festival for advanced and passionate students of the classical performing arts. Together, world-class faculty and gifted students present brilliant performances in an atmosphere of dynamic Christian faith. The MasterWorks Festival is held at Liberty University in Lynchburg, Virginia.
+
+[Visit the Official MasterWorks Festival Website](https://masterworksfestival.org/)
+
+# The Consummate Flutist
+
+The Consummate Flutist is a five-day summer masterclass every June at Carnegie Mellon University filled with inspiring masterclasses, lectures, and workshops with the TCF faculty and master teachers from around the country. During the class, attendees can also visit exhibitor and sponsor booths with flute makers and music retailers. During the masterclasses, performers work with a staff pianist to perform for the master teachers in solo and orchestral masterclasses.
+
+[Visit The Consummate Flutist Website](https://theconsummateflutist.my.canva.site/)

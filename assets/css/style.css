@@ -116,6 +116,15 @@ a {
     width: 295px;
 }
 
+#masterworks-img {
+    margin: 1rem 0;
+}
+
+#masterworks-img img {
+    max-width: 295px;
+    height: auto;
+}
+
 /* Styles applied when the viewport width is 767px or less */
 @media screen and (max-width: 350px) {
   #csehy-img img {

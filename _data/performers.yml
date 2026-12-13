@@ -6,7 +6,7 @@
 - name: Peter Krol
   instrument: ""
   photo: placeholder-musician.svg
-  bio: 'Peter Krol is a performer at the Csehy Benefit Concert.'
+  bio: 'Peter Krol is a performer at the Music Camps Benefit Concert.'
   slug: 'peter-krol'
 - name: Elsa Krol
   instrument: Flute, Piano, Voice
@@ -31,7 +31,7 @@
 - name: Jimmy Hallman
   instrument: ""
   photo: placeholder-musician.svg
-  bio: 'Jimmy Hallman is a performer at the Csehy Benefit Concert.'
+  bio: 'Jimmy Hallman is a performer at the Music Camps Benefit Concert.'
   slug: 'jimmy-hallman'
 # - name: Example Student
 #   instrument: Violin

@@ -1,13 +1,13 @@
 ---
 layout: default
-title: Csehy Benefit Concert
+title: Music Camps Benefit Concert
 ---
 
 <section class="hero">
-  <img class="banner-img" src="/assets/images/Krol Benefit Recital_Web Banner.jpg" alt="Csehy Benefit Concert - Support young musicians raising funds to attend summer music camp." />
-  <!-- <h1>Csehy Benefit Concert</h1>
+  <img class="banner-img" src="/assets/images/Krol Benefit Recital_Web Banner.jpg" alt="Music Camps Benefit Concert - Support young musicians raising funds to attend summer music camp." />
+  <!-- <h1>Music Camps Benefit Concert</h1>
   <p>Support four young musicians raising funds to attend summer music camp.</p> -->
-  <p><strong>Date:</strong> <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Csehy+Benefit+Concert&dates=20260121T000000Z/20260121T020000Z&details=Support+four+young+musicians+raising+funds+to+attend+summer+music+camp.&location=1865+Waddle+Rd,+State+College,+PA+16803&ctz=America/New_York" target="_blank" rel="noopener" id="event-date" style="text-decoration: underline;">Tuesday, January 20, 2026 at 7:00 P.M. (EST)</a> &nbsp;|&nbsp; <strong>Venue:</strong> <a href="https://www.google.com/maps/dir/?api=1&destination=1865+Waddle+Rd,+State+College,+PA+16803" target="_blank" rel="noopener" id="event-venue" style="text-decoration: underline;">Oakwood Presbyterian Church</a></p>
+  <p><strong>Date:</strong> <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Music+Camps+Benefit+Concert&dates=20260121T000000Z/20260121T020000Z&details=Support+young+musicians+raising+funds+to+attend+summer+music+camp.&location=1865+Waddle+Rd,+State+College,+PA+16803&ctz=America/New_York" target="_blank" rel="noopener" id="event-date" style="text-decoration: underline;">Tuesday, January 20, 2026 at 7:00 P.M. (EST)</a> &nbsp;|&nbsp; <strong>Venue:</strong> <a href="https://www.google.com/maps/dir/?api=1&destination=1865+Waddle+Rd,+State+College,+PA+16803" target="_blank" rel="noopener" id="event-venue" style="text-decoration: underline;">Oakwood Presbyterian Church</a></p>
   <p style="font-size: 0.95em; margin-top: 0.5rem;"><strong>Address:</strong> <a href="https://www.google.com/maps/search/1865+Waddle+Rd,+State+College,+PA+16803" target="_blank" rel="noopener" style="text-decoration: underline;">1865 Waddle Rd, State College, PA 16803</a></p>
   <p>
     <a class="btn primary" href="#donate">Donate</a>
@@ -71,10 +71,10 @@ title: Csehy Benefit Concert
   </div>
 
   <h3>Written Checks</h3>
-  <p>If you prefer to mail a check to the family you wish to support, please make the check payable to <strong>Csehy Summer School of Music</strong> and write <strong>"Kroeker camper fees"</strong> or <strong>"Krol camper fees"</strong> in the memo.</p>
+  <p>If you prefer to mail a check to the family you wish to support, please make the check payable to <strong>the family</strong> and write <strong>"Kroeker camper fees"</strong> or <strong>"Krol camper fees"</strong> in the memo.</p>
 
   <h3>At the Recital</h3>
-  <p>Two boxes (one for each family) are available in the back of the performance hall for cash or check donations. Please make checks payable to <strong>Csehy Summer School of Music</strong> and write <strong>"Kroeker camper fees</strong> or <strong>"Krol camper fees"</strong> in the memo.</p>
+  <p>Two boxes (one for each family) are available in the back of the performance hall for cash or check donations. Please make checks payable to <strong>the family you wish to support</strong> and write <strong>"Kroeker camper fees"</strong> or <strong>"Krol camper fees"</strong> in the memo.</p>
 </section>
 
 <footer>
