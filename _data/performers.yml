@@ -1,13 +1,3 @@
-- name: Kurt Kroeker
-  instrument: Violin
-  photo: kurt-kroeker-headshot-final.png
-  bio: 'Former violin student of Dr. James Lyon of Penn State University. Kurt performs classical, bluegrass, mariachi, Scottish, and Irish music.'
-  slug: 'kurt-kroeker'
-- name: Peter Krol
-  instrument: ""
-  photo: placeholder-musician.svg
-  bio: 'Peter Krol is a performer at the Music Camps Benefit Concert.'
-  slug: 'peter-krol'
 - name: Elsa Krol
   instrument: Flute, Piano, Voice
   photo: Elsa-headshot-orig.jpg
