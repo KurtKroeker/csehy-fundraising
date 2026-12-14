@@ -2,7 +2,7 @@
 layout: performer
 title: "Charlotte Krol"
 name: "Charlotte Krol"
-instrument: "Marimba, Piano"
+instrument: "Piano"
 photo: "Charlotte-headshot-orig.jpg"
 bio: >
   Charlotte Krol (piano) is in 11th grade homeschool. She participates in the
