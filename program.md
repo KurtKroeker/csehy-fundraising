@@ -8,7 +8,7 @@ permalink: /program/
 
 **{{ site.data.program.title }}**
 
-{{ site.data.program.date }} at {{ site.data.program.time }}
+{{ site.data.program.date }}, {{ site.data.program.time }}
 
 {{ site.data.program.venue }}
 {{ site.data.program.address }}
