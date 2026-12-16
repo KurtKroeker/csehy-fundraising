@@ -36,4 +36,11 @@ All three of us would also like to thank the ensemble and school educators who h
 * Sarah Shafer (Director of Nittany Valley Children's Choir)
 * Kristin Stephenson (Josephine's current piano instructor)
 
+<b>Jimmy</b> would like to thank his school music educators for their crucial investment in him ever since he picked up his first cello in fourth grade. Their encouragement, knowledge, kindness, and inspiration have helped him use God's gifts with excellence and joy. Thank you for giving him the support to embrace this blessing in our lives!
+
+* Emma Van Allen (Park Forest Elementary School, and now again at State High!)
+* Matthew Shaffer (Park Forest Middle School)
+
+Jimmy would also like to thank his loving parents for inspiring and encouraging him in his musical life.
+
 Thanks to Oakwood Presbyterian Church for allowing us to use their facility. We’re grateful for Caleb Olshefsky, who designed our flier, and for Dan Miller, who designed the program. And many thanks to YOU for coming to hear the recital!

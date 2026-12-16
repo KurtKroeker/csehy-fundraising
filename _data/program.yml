@@ -41,6 +41,17 @@ sections:
           - "Alanna Krol, soprano"
           - "Josephine Kroeker, alto"
 
+      - title: "The Swan (Le Cygne)"
+        composer: "Camille Saint-Saëns"
+        arranger: "Cadenza Editions"
+        performers:
+          - "Jimmy Hallman, cello"
+
+      - title: "He's a Pirate"
+        composer: "Klaus Badelt"
+        performers:
+          - "Jimmy Hallman, cello"
+
   - title: "Intermission"
     items:
       - title: ""

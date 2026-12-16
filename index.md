@@ -68,6 +68,17 @@ title: Music Camps Benefit Concert
         <p><a href="https://www.paypal.com/paypalme/krolpeter" target="_blank" rel="noopener"><img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://www.paypal.com/paypalme/krolpeter" alt="PayPal QR for krolpeter"></a></p>
       </div>
     </div>
+    <h4>For Jimmy Hallman</h4>
+    <div class="payment-card">
+      <div class="qr-container">
+        <p><a href="https://venmo.com/AllisonHallman777" target="_blank" rel="noopener">Venmo (@AllisonHallman777)</a></p>
+        <p><a href="https://venmo.com/AllisonHallman777" target="_blank" rel="noopener"><img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&amp;data=https%3A%2F%2Fvenmo.com%2FAllisonHallman777" alt="Venmo QR for AllisonHallman777"></a></p>
+      </div>
+      <div class="qr-container">
+        <p><a href="https://paypal.me/AliHallman" target="_blank" rel="noopener">PayPal (AliHallman)</a></p>
+        <p><a href="https://paypal.me/AliHallman" target="_blank" rel="noopener"><img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&amp;data=https%3A%2F%2Fpaypal.me%2FAliHallman" alt="PayPal QR for AliHallman"></a></p>
+      </div>
+    </div>
   </div>
 
   <h3>Written Checks</h3>

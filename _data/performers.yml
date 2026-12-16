@@ -19,9 +19,12 @@
   bio: '7th grade homeschool; piano & accordion. Sings in Nittany Valley Children’s Choir as part of Blue Choir and Concordia. Self-taught accordionist. Enjoys art and audiobooks.'
   slug: 'josephine-kroeker'
 - name: Jimmy Hallman
-  instrument: ""
-  photo: placeholder-musician.svg
-  bio: 'Jimmy Hallman is a performer at the Music Camps Benefit Concert.'
+  instrument: Cello
+  photo: jimmy-hallman.jpg
+  bio: >-
+    Jimmy is a ninth-grade homeschool and State High student who plays cello
+    and sings at State High and plays cello with the MasterWorks Student Orchestra.
+    This year will be his first at Csehy High School camp.
   slug: 'jimmy-hallman'
 # - name: Example Student
 #   instrument: Violin

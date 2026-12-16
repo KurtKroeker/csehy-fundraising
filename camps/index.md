@@ -26,6 +26,8 @@ Elsa first attended one week of Csehy’s high school program in 2023, and her f
 
 Josephine plans to attend Csehy for the first time, participating in the one-week middle school program. The cost is $950.
 
+Jimmy is excited to attend Csehy for the first time, participating in the one-week high school program. The cost is $750.
+
 # MasterWorks Festival
 
 <div id="masterworks-img">
