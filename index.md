@@ -82,10 +82,10 @@ title: Music Camps Benefit Concert
   </div>
 
   <h3>Written Checks</h3>
-  <p>If you prefer to mail a check to the family you wish to support, please make the check payable to <strong>the family</strong> and write <strong>"Kroeker camper fees"</strong> or <strong>"Krol camper fees"</strong> in the memo.</p>
+  <p>If you prefer to mail a check to the family you wish to support, please make the check payable to <strong>the family</strong> and write <strong>"Kroeker camper fees"</strong>, <strong>"Krol camper fees"</strong>, or <strong>"Hallman camper fees"</strong> in the memo.</p>
 
   <h3>At the Recital</h3>
-  <p>Two boxes (one for each family) are available in the back of the performance hall for cash or check donations. Please make checks payable to <strong>the family you wish to support</strong> and write <strong>"Kroeker camper fees"</strong> or <strong>"Krol camper fees"</strong> in the memo.</p>
+  <p>Donation boxes are available in the back of the performance hall for cash or check donations. Please make checks payable to <strong>the family you wish to support</strong> and write <strong>"Kroeker camper fees"</strong>, <strong>"Krol camper fees"</strong>, or <strong>"Hallman camper fees"</strong> in the memo.</p>
 </section>
 
 <footer>
