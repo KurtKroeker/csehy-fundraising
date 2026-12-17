@@ -72,29 +72,12 @@ sections:
         performers:
           - "Charlotte Krol, marimba"
       
-      - title: "L'Abeille (The Bee)"
-        composer: "François Schubert"
-        dates: "(1808-1878)"
-        performers: 
-          - "Kurt Kroeker, violin"
-      
-      - title: "Romance, Op. 41"
-        composer: "Anton Rubinstein"
-        dates: "(1829-1894)"
-        performers: 
-          - "Kurt Kroeker, violin"
-
-      - title: "Celtic Medley"
-        composer: "Traditional"
-        arranger: "Kurt Kroeker"
+      - title: "Duet in F Minor, Op. 4"
+        composer: "Ian Deterling"
         movements:
-          - title: "<b>Jigs:</b> The Road to Lisdoonvarna/The Rakes of Kildare/Smash the Windows"
-          - title: "<b>Strathspey:</b> The Laird of Drumblair"
-          - title: "<b>Reels:</b> Flowers of Edinburgh/St. Anne's Reel"
-        performers: 
+          - title: "I. Allegretto con brio"
+        performers:
           - "Kurt Kroeker, violin"
-          - "Josephine Kroeker, accordion"
-          - "Charlotte Krol, percussion"
-          - "Alanna Krol, piano"        
+          - "Peter Krol, trombone"
 
   - title: ""
