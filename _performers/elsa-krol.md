@@ -19,12 +19,35 @@ media_url: ""
 media_videos:
   - title: "Suite No. 3 in D, BWV 1068 by J.S. Bach"
     url: "https://www.youtube.com/watch?v=qOHDh8GUjkk"
+    year: 2025
   - title: "Sonatina in D, Op. 36, No. 6 by Muzio Clementi"
     url: "https://www.youtube.com/watch?v=SYFUcZahn2c"
+    year: 2025
   - title: "Fantasie, Op. 79 by Gabriel Fauré"
     url: "https://www.youtube.com/watch?v=VWk8kSxAoHQ"
+    year: 2025
   - title: "Andante and Rondo for Two Flutes and Piano, Op. 25 by Franz Doppler"
     url: "https://www.youtube.com/watch?v=OOzlRpeRwQk"
+    year: 2025
   - title: "Sonata No. 3 in F Major by Johann Ernst Galliard"
     url: "https://www.youtube.com/watch?v=c4lNCx6M6EU"
+    year: 2025
+  - title: "Syrinx for Flute Solo, L. 137 by Claude Debussy"
+    url: "https://www.youtube.com/watch?v=-ROLqKSa4jw"
+    year: 2026
+  - title: "Eine Kleine Nachtmusik by Wolfgang Amadeus Mozart"
+    url: "https://www.youtube.com/watch?v=lf6VXZULHM0"
+    year: 2026
+  - title: "Lift Thine Eyes to the Mountains from Elijah by Felix Mendelssohn"
+    url: "https://www.youtube.com/watch?v=hdo8orea5h0"
+    year: 2026
+  - title: "Nocturne in E-flat Major, Op. 9, No. 2 by Frédéric Chopin"
+    url: "https://www.youtube.com/watch?v=vAR5LoWhaxw"
+    year: 2026
+  - title: "Suite Irlandaise by Mathieu Alvado"
+    url: "https://www.youtube.com/watch?v=FoiWI6JVdf0"
+    year: 2026
+  - title: "Celtic Medley (Traditional)"
+    url: "https://www.youtube.com/watch?v=Ri3u5hfv3c0"
+    year: 2026
 ---

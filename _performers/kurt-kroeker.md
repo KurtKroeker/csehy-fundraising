@@ -10,4 +10,14 @@ media_url: ""
 media_videos:
   - title: "Danse Macabre, Op. 40 by Camille Saint-Saëns"
     url: "https://www.youtube.com/watch?v=ExQbw3cKeFs"
+    year: 2025
+  - title: "L’Abeille (The Bee) by François Schubert"
+    url: "https://www.youtube.com/watch?v=PEQFXw3KPvE"
+    year: 2026
+  - title: "Romance, Op. 41 by Anton Rubinstein"
+    url: "https://www.youtube.com/watch?v=DExDpA_FmSc"
+    year: 2026
+  - title: "Celtic Medley (Traditional)"
+    url: "https://www.youtube.com/watch?v=Ri3u5hfv3c0"
+    year: 2026
 ---
