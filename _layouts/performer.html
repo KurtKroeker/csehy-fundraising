@@ -29,7 +29,16 @@
         {{ page.bio }}
       </section>
 
-      {% if page.media_url %}
+      {% if page.media_videos and page.media_videos.size > 0 %}
+      <section class="performer-media" style="margin-top:1rem;">
+        <h2>Media</h2>
+        <ul>
+          {% for video in page.media_videos %}
+          <li><a href="{{ video.url | escape }}" target="_blank" rel="noopener">{{ video.title | escape }}</a></li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% elsif page.media_url and page.media_url != empty %}
       <section class="performer-media" style="margin-top:1rem;">
         <h2>Media</h2>
         <p>

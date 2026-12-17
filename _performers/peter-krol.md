@@ -13,4 +13,7 @@ bio: >
   the president of DiscipleMakers campus ministry and as the Preaching Pastor
   at Grace Fellowship Church of State College.
 media_url: ""
+media_videos:
+  - title: "Sonata No. 3 in F Major by Johann Ernst Galliard"
+    url: "https://www.youtube.com/watch?v=c4lNCx6M6EU"
 ---

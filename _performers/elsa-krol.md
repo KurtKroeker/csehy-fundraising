@@ -15,5 +15,16 @@ bio: >
   improvement to her personal musicianship. She's also really looking forward 
   to attending the Masterworks Festival and The Consummate Flutist camps this year.
   When she’s not playing music, she enjoys reading, writing, and goofing off with her siblings.
-media_url: "https://www.youtube.com/watch?v=-ROLqKSa4jw&list=PL1oCuRcw0OIdQO4DisjAaHiO_YBwYLuEm&index=2"
+media_url: ""
+media_videos:
+  - title: "Suite No. 3 in D, BWV 1068 by J.S. Bach"
+    url: "https://www.youtube.com/watch?v=qOHDh8GUjkk"
+  - title: "Sonatina in D, Op. 36, No. 6 by Muzio Clementi"
+    url: "https://www.youtube.com/watch?v=SYFUcZahn2c"
+  - title: "Fantasie, Op. 79 by Gabriel Fauré"
+    url: "https://www.youtube.com/watch?v=VWk8kSxAoHQ"
+  - title: "Andante and Rondo for Two Flutes and Piano, Op. 25 by Franz Doppler"
+    url: "https://www.youtube.com/watch?v=OOzlRpeRwQk"
+  - title: "Sonata No. 3 in F Major by Johann Ernst Galliard"
+    url: "https://www.youtube.com/watch?v=c4lNCx6M6EU"
 ---
