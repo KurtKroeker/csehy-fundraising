@@ -3,8 +3,14 @@ layout: performer
 title: "Peter Krol"
 name: "Peter Krol"
 instrument: ""
-photo: "placeholder-musician.svg"
+photo: "peter-krol-headshot.jpg"
 bio: >
-  Peter Krol is a performer at the Music Camps Benefit Concert.
+  Peter Krol received a Bachelor of Arts in Music degree from Bucknell
+  University, where he was granted the music department’s annual prize in 1999.
+  He has performed on trombone and euphonium with ensembles including the
+  Pittsburgh Symphony (with a 1,000-voice choir), the Billtown Brass, the Penn
+  Central Wind Band, and various school and university ensembles. He serves as
+  the president of DiscipleMakers campus ministry and as the Preaching Pastor
+  at Grace Fellowship Church of State College.
 media_url: ""
 ---
