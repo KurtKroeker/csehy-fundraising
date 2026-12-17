@@ -2,7 +2,7 @@
 layout: performer
 title: "Peter Krol"
 name: "Peter Krol"
-instrument: ""
+instrument: "Trombone"
 photo: "peter-krol-headshot.jpg"
 bio: >
   Peter Krol received a Bachelor of Arts in Music degree from Bucknell
