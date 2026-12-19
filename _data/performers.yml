@@ -26,6 +26,11 @@
     and sings at State High and plays cello with the MasterWorks Student Orchestra.
     This year will be his first at Csehy High School camp.
   slug: 'jimmy-hallman'
+- name: Cora Krol
+  instrument: Piano
+  photo: placeholder-musician.svg
+  bio: 'Cora Krol is a piano performer. Her biography and headshot are coming soon.'
+  slug: 'cora-krol'
 # - name: Example Student
 #   instrument: Violin
 #   photo: placeholder-musician.svg
