@@ -69,7 +69,7 @@ title: Music Camps Benefit Concert
         <p><a href="https://paypal.me/kurtkroeker" target="_blank" rel="noopener"><img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://paypal.me/kurtkroeker" alt="PayPal QR for kurtkroeker"></a></p>
       </div>
     </div>
-    <h4>For Charlotte and Alanna</h4>
+    <h4>For Elsa, Charlotte, Alanna, and Cora Krol</h4>
     <div class="payment-card">
       <div class="qr-container">
         <p><a href="https://venmo.com/Erin-Krol-1" target="_blank" rel="noopener">Venmo</a></p>
@@ -83,11 +83,11 @@ title: Music Camps Benefit Concert
     <h4>For Jimmy Hallman</h4>
     <div class="payment-card">
       <div class="qr-container">
-        <p><a href="https://venmo.com/AllisonHallman777" target="_blank" rel="noopener">Venmo (@AllisonHallman777)</a></p>
+        <p><a href="https://venmo.com/AllisonHallman777" target="_blank" rel="noopener">Venmo</a></p>
         <p><a href="https://venmo.com/AllisonHallman777" target="_blank" rel="noopener"><img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&amp;data=https%3A%2F%2Fvenmo.com%2FAllisonHallman777" alt="Venmo QR for AllisonHallman777"></a></p>
       </div>
       <div class="qr-container">
-        <p><a href="https://paypal.me/AliHallman" target="_blank" rel="noopener">PayPal (AliHallman)</a></p>
+        <p><a href="https://paypal.me/AliHallman" target="_blank" rel="noopener">PayPal</a></p>
         <p><a href="https://paypal.me/AliHallman" target="_blank" rel="noopener"><img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&amp;data=https%3A%2F%2Fpaypal.me%2FAliHallman" alt="PayPal QR for AliHallman"></a></p>
       </div>
     </div>
