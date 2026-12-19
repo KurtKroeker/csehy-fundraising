@@ -2,10 +2,10 @@
 layout: performer
 title: "Elsa Krol"
 name: "Elsa Krol"
-instrument: "Flute, Piano, Voice"
+instrument: "Flute"
 photo: "Elsa-headshot-orig.jpg"
 bio: >
-  Elsa Krol (flute, piano) is in 12th grade homeschool. She is involved in a
+  Elsa Krol (flute) is in 12th grade homeschool. She is involved in a
   number of ensembles at State College Area High School, including Symphonic
   Band, Marching Band, Symphony Orchestra, Master Singers, and Flute Choir. She
   was selected to perform on piano in the 2024 PMEA District 4 Jazz Band and
