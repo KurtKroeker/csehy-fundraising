@@ -18,15 +18,7 @@ Do not assume that a home-preview performer and a collection performer are the s
 
 ## Adding student performers
 
-Every student performer shown in `_data/performers.yml` must have:
-
-- A unique `name`
-- An `instrument`
-- A real or intentionally approved `photo` filename
-- A concise, factual `bio`
-- A `slug` matching the intended performer collection route
-
-Student performers generally need a corresponding `_performers/<slug>.md` page with:
+Add only the profile filename stem (slug) to `_data/performers.yml` in display order. The homepage uses the first 25 words of the profile bio. Keep all student details in `_performers/<slug>.md` with:
 
 - `layout: performer`
 - `title`
