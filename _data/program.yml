@@ -81,26 +81,55 @@ sections:
 
   - title: "Part 2"
     items:
-      - title: "Amazing Grace"
-        composer: "Traditional"
-        arranger: "Dennis Alexander"
+      - title: "Don't Worry, Be Happy"
+        composer: "Bobby McFerrin"
+        dates: "(b. 1950)"
         performers:
-          - "Alanna Krol, piano"
-
-      - title: "Mexican Murals"
-        composer: "Thomas A. Brown"
-        dates: "(1932-2016)"
-        movements:
-          - title: "1. Village Festival"
-        performers:
-          - "Charlotte Krol, marimba"
-      
+          - "Alanna Krol, soprano, ukelele"
+          
       - title: "Duet in F Minor, Op. 4"
         composer: "Ian Deterling"
+        dates: "(b. 1990)"        
         movements:
           - title: "I. Allegretto con brio"
         performers:
           - "Kurt Kroeker, violin"
           - "Peter Krol, trombone"
 
+      - title: "Etude in D major, Op. 139, No. 33"
+        composer: "Carl Czerny"
+        dates: "(1791-1857)"
+        performers:
+          - "Cora Krol, piano"
+        
+      - title: "Sinfonia from <i>Cantata 156</i>"
+        composer: "Johann Sebastian Bach"
+        dates: "(1685-1750)"
+        arranger: "Eric Simon"
+        performers:
+          - "Alanna Krol, clarinet, cello"
+          - "Elsa Krol, piano"
+
+      - title: "Les cloches de Genève: Nocturne ("The Bells of Geneva"), from Années de pèlerinage: Première année, Suisse, S. 160, No. 9"
+        composer: "Franz Liszt"
+        dates: "(1811-1886)"
+        performers:
+          - "Josephine Kroeker, piano"
+        
+        - title: "Flute Concerto No.1 in G major, K.313"
+        composer: "Wolfgang Amadeus Mozart"
+        dates: "(1756-1791)"
+        movements:
+          - title: "2. Adagio ma non troppo"
+          - title: "1. Allegro maestoso"
+        performers:
+          - "Elsa Krol, flute"
+          - "Graeme Burgan, piano"
+
+      - title: "Hommage à Chopin: Fantasy on 'This Is My Father’s World'"
+        composer: "Samuel Hsu"
+        dates: "(1947-2011)"        
+        performers: 
+          - "Graeme Burgan, piano"
+  
   - title: ""
