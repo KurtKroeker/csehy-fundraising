@@ -7,50 +7,73 @@ address: "1865 Waddle Rd, State College, PA 16803"
 sections:
   - title: "Part 1"
     items:
-      - title: "Invention No. 1 in C major, BWV 772"
-        composer: "Johann Sebastian Bach"
-        dates: "(1685-1750)"
-        performers:
-          - "Josephine Kroeker, piano"
-        
-      - title: "Arietta, Op. 43, No. 7"
-        composer: "Reinhold Moritzovich Gliere"
-        dates: "(1875-1956)"
-        performers:
-          - "Josephine Kroeker, piano"
-
-      - title: "Wedding Day at Troldhaugen, Op. 65, No. 6"
-        composer: "Edvard Grieg"
-        dates: "(1843-1907)"
+      - title: "Keyboard Sonata in D major, Hob.XVI:37"
+        composer: "Franz Joseph Haydn"
+        dates: "(1732-1809)"
+        movements:
+          - title: "1. Allegro con brio"
         performers:
           - "Charlotte Krol, piano"
-
-      - title: "Eine Kleine Nachtmusik"
-        composer: "Wolfgang Amadeus Mozart"
-        dates: "(1756-1791)"
-        arranger: "John Higgins"
-        movements:
-          - title: "1. Allegro"
-        performers: 
-          - "Alanna Krol, clarinet"
-
-      - title: "'Lift Thine Eyes to the Mountains' from <i>Elijah</i>"
-        composer: "Felix Mendelssohn-Bartholdy"
-        dates: "(1809-1847)"
-        performers:
-          - "Alanna Krol, soprano"
-          - "Josephine Kroeker, alto"
-
+        
       - title: "The Swan (Le Cygne)"
-        composer: "Camille Saint-Saëns"
-        arranger: "Cadenza Editions"
+        composer: "Camille Saint-Saens"
+        dates: "(1835-1921)"
         performers:
           - "Jimmy Hallman, cello"
+          - "Charlotte Krol, piano"
 
       - title: "He's a Pirate"
         composer: "Klaus Badelt"
+        dates: "(b. 1967)"
+        arranger: "Tsiatigo Education"
         performers:
           - "Jimmy Hallman, cello"
+          - "Charlotte Krol, piano"
+        
+        - title: "Flute Sonata in E-flat Major, BWV 1031"
+        composer: "Johann Sebastian Bach"
+        dates: "(1685-1750)"
+        movements:
+          - title: "1. Allegro moderato"
+        performers:
+          - "Elsa Krol, flute"
+          - "Graeme Burgan, piano"
+
+      - title: "Swing Low, Sweet Chariot"
+        composer: "African-American Spiritual"
+        performers: 
+          - "Cora Krol, trumpet"
+          - "Peter Krol, trombone"
+
+      - title: "Over the Rainbow"
+        composer: "Harold Arlen"
+        dates: "(1905-1986)"
+        performers:
+          - "Alanna Krol, piano"
+
+      - title: "Great is Thy Faithfulness"
+        composer: "William M. Runyan"
+        dates: "(1870-1957)"
+        arranger: "Julie A. Lind"
+        performers:
+          - "Alanna Krol, piano"
+
+      - title: "O del mio dolce ardor (O thou my own true love)"
+        composer: "Christoph Willibald von Gluck"
+        dates: "(1714-1787)"
+        arranger: "John Glenn Paton"
+        text: "Raniero de Calzabigi"
+        performers:
+          - "Elsa Krol, soprano"
+          - "Graeme Burgan, piano"
+
+      - title: "Hungarian Dance No. 5 in G minor"
+        composer: "Johannes Brahms"
+        dates: "(1833-1897)"
+        arranger: "Josephine Kroeker"
+        performers:
+          - "Josephine Kroeker, accordion"
+          - "Kurt Kroeker, violin"          
 
   - title: "Intermission"
     items:
