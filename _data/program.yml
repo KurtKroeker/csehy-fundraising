@@ -30,7 +30,7 @@ sections:
           - "Jimmy Hallman, cello"
           - "Charlotte Krol, piano"
         
-        - title: "Flute Sonata in E-flat Major, BWV 1031"
+      - title: "Flute Sonata in E-flat Major, BWV 1031"
         composer: "Johann Sebastian Bach"
         dates: "(1685-1750)"
         movements:
@@ -110,13 +110,13 @@ sections:
           - "Alanna Krol, clarinet, cello"
           - "Elsa Krol, piano"
 
-      - title: "Les cloches de Genève: Nocturne ("The Bells of Geneva"), from Années de pèlerinage: Première année, Suisse, S. 160, No. 9"
+      - title: 'Les cloches de Genève: Nocturne ("The Bells of Geneva"), from Années de pèlerinage: Première année, Suisse, S. 160, No. 9'
         composer: "Franz Liszt"
         dates: "(1811-1886)"
         performers:
           - "Josephine Kroeker, piano"
         
-        - title: "Flute Concerto No.1 in G major, K.313"
+      - title: "Flute Concerto No.1 in G major, K.313"
         composer: "Wolfgang Amadeus Mozart"
         dates: "(1756-1791)"
         movements:
