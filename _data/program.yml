@@ -11,7 +11,7 @@ sections:
         composer: "Franz Joseph Haydn"
         dates: "(1732-1809)"
         movements:
-          - title: "1. Allegro con brio"
+          - title: "I. Allegro con brio"
         performers:
           - "Charlotte Krol, piano"
         
@@ -34,7 +34,7 @@ sections:
         composer: "Johann Sebastian Bach"
         dates: "(1685-1750)"
         movements:
-          - title: "1. Allegro moderato"
+          - title: "I. Allegro moderato"
         performers:
           - "Elsa Krol, flute"
           - "Graeme Burgan, piano"
@@ -120,8 +120,8 @@ sections:
         composer: "Wolfgang Amadeus Mozart"
         dates: "(1756-1791)"
         movements:
-          - title: "2. Adagio ma non troppo"
-          - title: "1. Allegro maestoso"
+          - title: "II. Adagio ma non troppo"
+          - title: "I. Allegro maestoso"
         performers:
           - "Elsa Krol, flute"
           - "Graeme Burgan, piano"
