@@ -1,0 +1,25 @@
+<link rel="stylesheet" href="{{ '/assets/css/themes.css' | relative_url }}">
+<script>
+  (() => {
+    const themes = { hall: 'Modern Concert Hall', summer: 'Summer in Harmony', festival: 'Contemporary Arts Festival' };
+    const chosen = new URLSearchParams(location.search).get('theme');
+    // Without a recognized preview URL, use the default Concert Hall CSS.
+    if (!Object.hasOwn(themes, chosen)) return;
+
+    document.documentElement.dataset.theme = chosen;
+    document.addEventListener('DOMContentLoaded', () => {
+      const menu = document.createElement('select');
+      menu.id = 'theme-preview';
+      menu.setAttribute('aria-label', 'Preview concert theme');
+      for (const [value, label] of Object.entries(themes)) menu.add(new Option(label, value));
+      menu.value = chosen;
+      menu.onchange = () => {
+        document.documentElement.dataset.theme = menu.value;
+        const current = new URL(location.href);
+        current.searchParams.set('theme', menu.value);
+        history.replaceState(null, '', current);
+      };
+      document.body.append(menu);
+    });
+  })();
+</script>

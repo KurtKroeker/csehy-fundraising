@@ -4,9 +4,10 @@ title: Music Camps Benefit Concert
 ---
 
 <section class="hero">
-  <img class="banner-img" src="/assets/images/Krol Benefit Recital_Web Banner.jpg" alt="Music Camps Benefit Concert - Support young musicians raising funds to attend summer music camp." />
-  <!-- <h1>Music Camps Benefit Concert</h1>
-  <p>Support four young musicians raising funds to attend summer music camp.</p> -->
+  <h1 class="concert-banner" aria-label="Music Camps Benefit Concert - Support young musicians raising funds to attend summer music camp.">
+    <span class="year">{{ site.data.program.date | split: ' ' | last }}</span>
+    Music Camps<br><em>Benefit Concert</em>
+  </h1>
   <p><strong>Date:</strong> <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Music+Camps+Benefit+Concert&dates=20270120T000000Z/20270120T013000Z&details=Support+young+musicians+raising+funds+to+attend+summer+music+camp.&location=1865+Waddle+Rd,+State+College,+PA+16803&ctz=America/New_York" target="_blank" rel="noopener" id="event-date" style="text-decoration: underline;">{{ site.data.program.date }}, {{ site.data.program.time }} (EST)</a> &nbsp;|&nbsp; <strong>Venue:</strong> <a href="https://www.google.com/maps/dir/?api=1&destination=1865+Waddle+Rd,+State+College,+PA+16803" target="_blank" rel="noopener" id="event-venue" style="text-decoration: underline;">Oakwood Presbyterian Church</a></p>
   <p style="font-size: 0.95em; margin-top: 0.5rem;"><strong>Address:</strong> <a href="https://www.google.com/maps/search/1865+Waddle+Rd,+State+College,+PA+16803" target="_blank" rel="noopener" style="text-decoration: underline;">1865 Waddle Rd, State College, PA 16803</a></p>
   <p>
@@ -26,13 +27,24 @@ title: Music Camps Benefit Concert
 <section id="performers-preview">
   <h2>Student Performers</h2>
   <ul>
-    {% for p in site.data.performers %}
+    {% for slug in site.data.performers %}
+    {% assign path = '/performers/' | append: slug | append: '/' %}
+    {% assign p = site.performers | where: 'url', path | first %}
+    {% assign profile_url = p.url | relative_url %}
     <li class="performer-card">
-      <a href="{{ '/performers/' | append: p.slug }}"><img src="{{ '/assets/images/' | append: p.photo | relative_url }}" alt="Photo of {{ p.name }}" loading="lazy"></a>
+      <a href="{{ profile_url }}"><img src="{{ '/assets/images/' | append: p.photo | relative_url }}" alt="Photo of {{ p.name }}" loading="lazy"></a>
       <div>
         <h3>{{ p.name }}</h3>
         <p class="instrument">{{ p.instrument }}</p>
-        <p class="bio">{{ p.bio }}</p>
+        {% assign bio = p.bio | markdownify | strip_html | normalize_whitespace | strip %}
+        {% assign preview = bio | truncatewords: 25, '' %}
+        <p class="bio">
+          {%- if preview != bio -%}
+            {{ preview | append: '…' | replace: '.…', '…' | replace: ',…', '…' }}&nbsp;<a href="{{ profile_url }}" aria-label="more about {{ p.name | escape }}">more</a>
+          {%- else -%}
+            {{ bio }}
+          {%- endif -%}
+        </p>
       </div>
     </li>
     {% endfor %}
@@ -57,7 +69,7 @@ title: Music Camps Benefit Concert
         <p><a href="https://paypal.me/kurtkroeker" target="_blank" rel="noopener"><img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://paypal.me/kurtkroeker" alt="PayPal QR for kurtkroeker"></a></p>
       </div>
     </div>
-    <h4>For Charlotte and Alanna</h4>
+    <h4>For Elsa, Charlotte, Alanna, and Cora Krol</h4>
     <div class="payment-card">
       <div class="qr-container">
         <p><a href="https://venmo.com/Erin-Krol-1" target="_blank" rel="noopener">Venmo</a></p>
@@ -71,11 +83,11 @@ title: Music Camps Benefit Concert
     <h4>For Jimmy Hallman</h4>
     <div class="payment-card">
       <div class="qr-container">
-        <p><a href="https://venmo.com/AllisonHallman777" target="_blank" rel="noopener">Venmo (@AllisonHallman777)</a></p>
+        <p><a href="https://venmo.com/AllisonHallman777" target="_blank" rel="noopener">Venmo</a></p>
         <p><a href="https://venmo.com/AllisonHallman777" target="_blank" rel="noopener"><img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&amp;data=https%3A%2F%2Fvenmo.com%2FAllisonHallman777" alt="Venmo QR for AllisonHallman777"></a></p>
       </div>
       <div class="qr-container">
-        <p><a href="https://paypal.me/AliHallman" target="_blank" rel="noopener">PayPal (AliHallman)</a></p>
+        <p><a href="https://paypal.me/AliHallman" target="_blank" rel="noopener">PayPal</a></p>
         <p><a href="https://paypal.me/AliHallman" target="_blank" rel="noopener"><img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&amp;data=https%3A%2F%2Fpaypal.me%2FAliHallman" alt="PayPal QR for AliHallman"></a></p>
       </div>
     </div>

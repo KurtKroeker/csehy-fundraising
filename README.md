@@ -14,8 +14,9 @@ This repository contains a minimal Jekyll scaffold for a mostly-static website t
 Edit content directly in the GitHub web UI. Files to edit:
 
 - `index.md` — for hero text, event date/venue, donate link
-- `_data/performers.yml` — to update performer names, bios, and photo filenames
-- `assets/images/` — upload performer photos via the web UI (use the same filenames referenced in `_data/performers.yml`)
+- `_data/performers.yml` — select and order homepage students by filename without the extension
+- `_performers/<slug>.md` — edit names, instruments, photos, and full bios. The homepage automatically previews the first 25 words.
+- `assets/images/` — upload performer photos via the web UI (use the same filenames referenced in `_performers/*.md`)
 - `assets/css/style.css` — basic styling (developer help recommended)
 
 ### Quick editing steps in GitHub web UI
@@ -69,7 +70,7 @@ Open http://127.0.0.1:4000 in your browser (append `/csehy-fundraising/` if you 
 
 Notes
 - The `Gemfile` in the repository pins `jekyll` and `webrick` for local development.
-- Ensure images referenced in `_data/performers.yml` and `_performers/*.yml` exist in `assets/images/`.
+- Ensure images referenced in `_performers/*.md` exist in `assets/images/`.
 
 ## Content checklist before launch
 

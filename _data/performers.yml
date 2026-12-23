@@ -1,47 +1,7 @@
-- name: Elsa Krol
-  instrument: Flute, Piano, Voice
-  photo: elsa-headshot.jpg
-  bio: >-
-    Elsa Krol (flute) is in 12th grade homeschool. She is involved in ensembles
-    at State College Area High School, including Symphonic Band, Marching Band,
-    Symphony Orchestra, Master Singers, and Flute Choir. She was selected to
-    perform for PMEA All-State Wind Ensemble (2025), PMEA All-State Orchestra
-    (2026), and NAfME All-Eastern Honors Band (2027). What she most enjoys about
-    attending Csehy Summer School of Music is all the practice time, the Christian
-    instruction, the music theory classes, and the dramatic improvement to her
-    personal musicianship. She's also really looking forward to attending the
-    Masterworks Festival and The Consummate Flutist camps this year. When she's
-    not playing music, she enjoys reading, writing, and goofing off with her siblings.
-  slug: 'elsa-krol'
-- name: Charlotte Krol
-  instrument: Piano
-  photo: charlotte-headshot.jpg
-  bio: '11th grade homeschool; piano. Participates in Symphonic Band, Marching Band, and Symphony Orchestra. Enjoys baseball, archery, and reading.'
-  slug: 'charlotte-krol'
-- name: Alanna Krol
-  instrument: Piano, Clarinet, Voice
-  photo: alanna-headshot.jpg
-  bio: 'Alanna is a 6th grade homeschool student who plays clarinet and piano, sings with the Nittany Valley Children’s Choir, and enjoys theater. She is attending Csehy Middle School camp for the second time.'
-  slug: 'alanna-krol'
-- name: Josephine Kroeker
-  instrument: Piano, Accordion, Voice
-  photo: josie-headshot-3.png
-  bio: '7th grade homeschool; piano & accordion. Sings in Nittany Valley Children’s Choir as part of Blue Choir and Concordia. Self-taught accordionist. Enjoys art and audiobooks.'
-  slug: 'josephine-kroeker'
-- name: Jimmy Hallman
-  instrument: Cello
-  photo: jimmy-hallman.jpg
-  bio: >-
-    Jimmy is a ninth-grade homeschool and State High student who plays cello
-    and sings at State High and plays cello with the MasterWorks Student Orchestra.
-    This year will be his first at Csehy High School camp.
-  slug: 'jimmy-hallman'
-- name: Cora Krol
-  instrument: Piano
-  photo: placeholder-musician.svg
-  bio: 'Cora Krol is a piano performer. Her biography and headshot are coming soon.'
-  slug: 'cora-krol'
-# - name: Example Student
-#   instrument: Violin
-#   photo: placeholder-musician.svg
-#   bio: 'Example Student is a sample performer entry. Replace this entry or remove it when adding real performers.'
+# Homepage students in display order. Each entry matches _performers/<slug>.md.
+- elsa-krol
+- charlotte-krol
+- alanna-krol
+- josephine-kroeker
+- jimmy-hallman
+- cora-krol
