@@ -11,9 +11,7 @@ title: Acknowledgements
 
 <h2 style="font-style: italic; font-family: serif;">Thank You! 🙏</h2>
 
-Many thanks to Kurt Kroeker for donating his talents to help us raise funds for summer music camps.
-
-We couldn't do this without your help!
+We couldn't do this without the help of our many instructors!
 
 <b>Elsa, Charlotte, Alanna, and Cora</b> would like to thank their private music educators for their ongoing investment. We are deeply grateful for not only their skill but also their generosity to us. Elsa studies flute with Dr. Naomi Seidman and voice with Olivia Leskowicz. Charlotte studies piano with Emily Bourne. Alanna studies clarinet with Brandy Davis. Alanna and Cora both study piano with Kristin Stephenson. We wouldn’t make nearly as much progress without you!
 
