@@ -15,9 +15,9 @@ Many thanks to Kurt Kroeker for donating his talents to help us raise funds for 
 
 We couldn't do this without your help!
 
-<b>Charlotte and Alanna</b> would like to thank their private music educators for their ongoing investment. We are deeply grateful for not only their skill but also their generosity to us. Charlotte has studied percussion with Dr. James Latten. Both of us study piano with Kristin Stephenson. We wouldn’t make nearly as much progress without you!
+<b>Elsa, Charlotte, Alanna, and Cora</b> would like to thank their private music educators for their ongoing investment. We are deeply grateful for not only their skill but also their generosity to us. Elsa studies flute with Dr. Naomi Seidman and voice with Olivia Leskowicz. Charlotte studies piano with Emily Bourne. Alanna studies clarinet with Brandy Davis. Alanna and Cora both of us study piano with Kristin Stephenson. We wouldn’t make nearly as much progress without you!
 
-All three of us would also like to thank the ensemble and school educators who have poured so much into us:
+All four of us would also like to thank the ensemble, school, and former private educators who have poured so much into us:
 
 * Roy Schaeffer (Park Forest Elementary School, retired)
 * Dr. Patrick Feher (Park Forest Elementary School)
@@ -27,7 +27,9 @@ All three of us would also like to thank the ensemble and school educators who h
 * Douglas Schunk (State College Area High School)
 * Emma Van Allen (State College Area High School)
 * Sarah Shafer (Nittany Valley Children’s Choir)
-* Wendy Bachman (former piano teacher)
+* Wendy Bachman (former piano instructor)
+* Dr. Jim Latten (former percussion instructor)
+* Susan Kroeker (former flute instructor)
 
 <b>Josephine</b> would like to share her own deeply-felt gratitude for the following influences on her musical and personal development:
 
